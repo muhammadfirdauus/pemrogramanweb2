@@ -76,6 +76,21 @@
                                 <option value="Custom">Konsultasi Custom Project</option>
                             </select>
                         </div>
+                        <!-- Fitur Baru: Dynamic Input Dengan Tombol Tambah -->
+                         <div class="form-group">
+                             <label>Link Website Acuan/Referensi Desain Anda:</label>
+                             <p style="font-size: 0.85rem; color: #666; margin-bottom: 8px;">Punya contoh website yang Anda sukai? Klik tombol tambah jika memiliki lebih dari 1 tautan acuan.</p>
+                             
+                             <!-- Wadah Penampung Elemen Inputan Yang Ditambahkan JavaScript -->
+                             <div id="wadah-referensi">
+                                 <div class="dynamic-input-row" id="referensi-row-1">
+                                     <input type="url" name="referensi_link[]" placeholder="[Link bermasalah akan dihapus]" class="input-dynamic">
+                                 </div>
+                             </div>
+                             
+                             <!-- Tombol Pemicu JavaScript tambahInputLink() -->
+                             <button type="button" class="btn-tambah" onclick="tambahInputLink()">+ Tambah Link Acuan Lain</button>
+                         </div>
 
                         <div class="form-group">
                             <label>Layanan Tambahan (Add Ons):</label>
@@ -112,20 +127,22 @@
                 </form>       
             </div>
     
-            <!-- Bagian Informasi Alamat dan Peta Studio -->
-            <section>
-                <hr>
-                <h3>Kantor dan Studio Operasional</h3>
-                <p><b>Poliban DigiCraft Studio Banjarmasin</b><br>
-                    Gedung Laboratorium Bisnis Digital, Kampus Politeknik Negeri Banjarmasin<br>
-                    Jalan Brigjen H. Hasan Basry, Kayu Tangi, Banjarmasin, Kalimantan Selatan<br>
-                    Email: <i>info@digicraftstudio.ac.id</i> | WhatsApp: <i>0812-5555-8888</i></p>
-    
-                <h4>Lokasi Studio di Google Maps:</h4>
-                <iframe src="https://maps.google.com/maps?q=Politeknik%20Negeri%20Banjarmasin&t=&z=15&ie=UTF8
-    &iwloc=&output=embed" width="100%" height="250" frameborder="0" style="border:0;"
-                    allowfullscreen=""></iframe>
-            </section>
+            <div class="contact-info-card">
+                <!-- Bagian Informasi Alamat dan Peta Studio -->
+                <aside>
+                    <hr>
+                    <h3>Kantor dan Studio Operasional</h3>
+                    <p><b>Poliban DigiCraft Studio Banjarmasin</b><br>
+                        Gedung Laboratorium Bisnis Digital, Kampus Politeknik Negeri Banjarmasin<br>
+                        Jalan Brigjen H. Hasan Basry, Kayu Tangi, Banjarmasin, Kalimantan Selatan<br>
+                        Email: <i>info@digicraftstudio.ac.id</i> | WhatsApp: <i>0812-5555-8888</i></p>
+        
+                    <h4>Lokasi Studio di Google Maps:</h4>
+                    <iframe src="https://maps.google.com/maps?q=Politeknik%20Negeri%20Banjarmasin&t=&z=15&ie=UTF8
+        &iwloc=&output=embed" width="100%" height="250" frameborder="0" style="border:0;"
+                        allowfullscreen=""></iframe>
+                    </aside>
+            </div>
         </div>
         </section>
     </main>
@@ -134,5 +151,6 @@
         <hr>
         <p align="center">&copy; 2026 Poliban DigiCraft Studio - Hak Cipta dilindungi Undang-undang.</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
